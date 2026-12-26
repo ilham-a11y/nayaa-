@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Dua puluh enam bunga</title>
+<meta name="claude:search" content="Kado ulang tahun ke-26 berbentuk website romantis. Pembukanya kotak kado berpita, lalu ada buket 26 bunga yang bisa diketuk, album foto pasangan, strip photobox, surat cinta, piringan hitam dengan tautan lagu, kue dengan lilin yang bisa ditiup, dan undangan berisi doa menuju pernikahan, diiringi musik piano. Warnanya merah anggur, merah muda, dan kuning mentega. Birthday gift page, love letter, photo album.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Ada kado untukmu">
+<meta property="og:description" content="Buka pelan-pelan, ya.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23560d29'/%3E%3Cpath d='M13 0h6v32h-6zM0 13h32v6H0z' fill='%23efb851'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Figtree:wght@400;500;600&family=Delius&display=swap">
+<style>
+:root{color-scheme:light;--wine:#560d29;--deep:#3d071b;--rasp:#b02a55;--blush:#ffcfd4;--pale:#ffe6e6;--butter:#ffd98a;--gold:#e9b04a;--ink:#3d071b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--blush);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+body.kunci{overflow:hidden}
+h1,h2{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,84px)}h2{font-size:clamp(34px,4.6vw,58px)}
+p{margin:0;max-width:56ch;text-wrap:pretty}
+img{display:block;max-width:100%;height:auto}
+button{font:600 17px/1 Figtree,system-ui,sans-serif;color:inherit;border:0;background:none;cursor:pointer;min-height:48px;touch-action:manipulation}
+.btn{padding:0 28px;border-radius:999px;background:var(--wine);color:#fff}.btn:hover{background:var(--rasp)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.band{padding:clamp(64px,8vw,120px) max(5vw,18px)}.in{max-width:1200px;margin:auto}
+.tulis{font-family:Delius,"Comic Sans MS",cursive}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body class="kunci">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs">
+<linearGradient id="satin" x1="0" x2="1"><stop offset="0" stop-color="#d98f2b"/><stop offset=".3" stop-color="#ffe2a0"/><stop offset=".55" stop-color="#efb851"/><stop offset="1" stop-color="#c97f22"/></linearGradient>
+<linearGradient id="satin2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6ac"/><stop offset=".5" stop-color="#efb851"/><stop offset="1" stop-color="#c47a20"/></linearGradient>
+</defs></svg>
+
+<style>
+#kado{position:fixed;inset:0;z-index:50;overflow:hidden}
+#kado .sisi{position:absolute;top:0;bottom:0;width:50.2%;background:var(--wine);transition:transform 1.5s cubic-bezier(.7,0,.2,1) .55s}
+#kado .sisi.l{left:0;background:linear-gradient(90deg,#4a0a22,#6d1536)}#kado .sisi.r{right:0;background:linear-gradient(90deg,#6d1536,#430820)}
+#kado .sisi::after{content:"";position:absolute;left:0;right:0;top:calc(34% - 32px);height:64px;background:linear-gradient(#d08a2b,#ffe3a4 28%,#efb851 60%,#bd731d);box-shadow:0 10px 0 -2px rgba(40,2,16,.35)}
+#kado .tegak{position:absolute;top:0;bottom:0;left:calc(50% - 32px);width:64px;background:linear-gradient(90deg,#d08a2b,#ffe3a4 28%,#efb851 60%,#bd731d);box-shadow:8px 0 0 -1px rgba(40,2,16,.35);transition:transform .9s cubic-bezier(.6,0,.8,.4) .15s}
+#kado .pita{position:absolute;left:50%;top:34%;width:min(82vw,430px);transform:translate(-50%,-50%);transition:transform .8s cubic-bezier(.5,-.3,.8,.5),opacity .5s .25s}
+#kado .label{position:absolute;left:50%;top:calc(34% + min(17vw,92px));width:min(86vw,390px);transform:translateX(-50%) rotate(-2deg);transform-origin:50% 0;background:#fff6f3;border-radius:6px;padding:44px 26px 28px;text-align:center;box-shadow:10px 14px 0 rgba(40,2,16,.35);transition:transform .8s cubic-bezier(.5,-.2,.8,.5),opacity .5s .2s}
+#kado .label::before{content:"";position:absolute;top:14px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:#6d1536;box-shadow:inset 2px 3px 0 #3d071b,0 0 0 4px var(--gold)}
+#kado .label b{display:block;font:400 clamp(30px,8vw,38px)/1.08 "Yeseva One",Georgia,serif;margin-bottom:10px}
+#kado .label p{margin:0 auto 20px}
+#kado.buka .l{transform:translateX(-101%)}#kado.buka .r{transform:translateX(101%)}
+#kado.buka .tegak{transform:translateY(105%)}
+#kado.buka .pita{transform:translate(-50%,-10%) scale(1.25) rotate(8deg);opacity:0}
+#kado.buka .label{transform:translate(-50%,60vh) rotate(9deg);opacity:0}
+</style>
+<div id="kado" role="dialog" aria-label="Kotak kado">
+ <div class="sisi l"></div><div class="sisi r"></div><div class="tegak"></div>
+ <svg class="pita" viewBox="0 0 430 230" aria-hidden="true">
+  <path d="M190 120C150 150 120 190 96 226l34-6 18 10C168 190 196 160 222 132zM240 120c40 30 70 70 94 106l-34-6-18 10c-20-40-48-70-74-98z" fill="#c47a20"/>
+  <path d="M212 112C160 30 70-4 26 26-14 54 14 130 66 142c52 10 110-6 146-30z" fill="url(#satin2)"/><path d="M212 112C160 66 100 44 70 62c-24 16-8 50 26 54 40 4 84 2 116-4z" fill="#b86d1b"/><path d="M212 112C168 84 118 70 92 82c-10 8 0 22 20 24 36 4 72 6 100 6z" fill="#8f4f12"/>
+  <path d="M218 112C270 30 360-4 404 26c40 28 12 104-40 116-52 10-110-6-146-30z" fill="url(#satin2)"/><path d="M218 112c52-46 112-68 142-50 24 16 8 50-26 54-40 4-84 2-116-4z" fill="#b86d1b"/><path d="M218 112c44-28 94-42 120-30 10 8 0 22-20 24-36 4-72 6-100 6z" fill="#8f4f12"/>
+  <path d="M30 40C60 18 130 40 180 86M400 40c-30-22-100 0-150 46" fill="none" stroke="#fff3d0" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+  <rect x="184" y="80" width="62" height="66" rx="20" fill="url(#satin)"/><path d="M200 86c-5 18-5 36 0 54M228 86c5 18 5 36 0 54" stroke="#b86d1b" stroke-width="3" fill="none"/>
+ </svg>
+ <div class="label"><b>Untuk Inayatul Munawwara</b><p id="hitung">27 Desember 2026</p><button class="btn" id="bukaBtn">Buka kadonya</button></div>
+</div>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:var(--wine);color:#fff}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px max(5vw,14px);max-width:none}
+header nav{display:flex;gap:clamp(2px,2vw,22px)}
+header a{color:#fff;text-decoration:none;padding:12px 8px;font-weight:500;font-size:16px}header a:hover{color:var(--butter)}
+#musikBtn{display:flex;align-items:center;gap:9px;padding:0 8px;font-size:16px;font-weight:500}
+#musikBtn i{display:flex;align-items:flex-end;gap:3px;height:18px}#musikBtn i s{width:3px;height:5px;background:var(--butter);border-radius:2px}
+#musikBtn[aria-pressed=true] s{animation:nada .9s ease-in-out infinite alternate}#musikBtn s:nth-child(2){animation-delay:-.4s!important}#musikBtn s:nth-child(3){animation-delay:-.7s!important}
+@keyframes nada{to{height:18px}}
+@media(max-width:460px){#musikBtn span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#musikBtn{min-width:44px;justify-content:center}}
+#awal{background:var(--blush);padding:clamp(28px,5vw,72px) max(5vw,18px) 0;overflow:hidden}
+#awal .in{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,5vw,80px);align-items:center}
+#awal p{font-size:clamp(17px,1.6vw,20px);margin:22px 0 30px;max-width:42ch}
+#awal a.btn{display:inline-flex;align-items:center;min-height:52px;text-decoration:none;font-weight:600}
+.lengkung{position:relative;padding:0 6% 9%;align-self:end}
+.lengkung img{width:100%;aspect-ratio:.74;object-fit:cover;object-position:50% 72%;border-radius:999px 999px 0 0;box-shadow:0 0 0 10px #fff6f3,0 0 0 14px var(--gold)}
+.lengkung svg{position:absolute;left:-7%;bottom:-2%;width:114%;overflow:visible;pointer-events:none}
+@media(max-width:760px){#awal .in{grid-template-columns:minmax(0,1fr)}.lengkung{max-width:430px;width:100%;margin:12px auto 0}}
+</style>
+<header><div class="in"><nav aria-label="Bagian"><a href="#buket">Buket</a><a href="#album">Album</a><a href="#surat">Surat</a><a href="#kue">Kue</a><a href="#doa">Doa</a></nav>
+<button id="musikBtn" aria-pressed="false" aria-label="Musik"><i aria-hidden="true"><s></s><s></s><s></s></i><span>Musik</span></button></div></header>
+<main>
+<section id="awal"><div class="in">
+ <div><h1>Selamat ulang tahun yang <span style="white-space:nowrap">ke-26,</span> Inayatul</h1>
+ <p>Dua puluh enam tahun kamu ada di dunia, dan duniaku jadi jauh lebih hangat karenanya. Hari ini kubawakan dua puluh enam bunga, satu untuk setiap tahunmu.</p>
+ <a class="btn" href="#buket">Lihat bunganya</a></div>
+ <div class="lengkung"><img src="foto/bunga.jpg" width="585" height="1040" alt="Kamu tersenyum lebar sambil memegang buket bunga merah"><svg viewBox="0 0 600 170" id="kaki" aria-hidden="true"></svg></div>
+</div></section>
+
+<style>
+#buket{background:var(--wine);color:#fff}
+#buket .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,5vw,80px);align-items:center}
+#buket p{margin:20px 0 24px;color:#ffdfe2}
+#buket .kuning{background:var(--butter);color:var(--ink)}#buket .kuning:hover{background:#fff}
+#jumlah{margin:18px 0 0!important;color:var(--butter)!important;font-weight:600}
+.vas{position:relative;max-width:620px;width:100%;margin:auto}
+.vas svg{display:block;width:100%;overflow:visible}
+.vas g.b{cursor:pointer;outline:0}.vas g.b>g{transition:transform .45s cubic-bezier(.3,1.7,.5,1)}
+.vas g.b:hover>g{transform:scale(1.1)}.vas g.b.ini>g{transform:scale(1.28)}
+.vas .halo{opacity:0}.vas g.b.ini .halo,.vas g.b:focus-visible .halo{opacity:1}
+.vas .hati{opacity:0;transition:opacity .3s}.vas g.b.sudah .hati{opacity:1}
+#kartu{position:absolute;left:50%;top:69%;width:min(84%,430px);min-height:132px;transform:translateX(-50%) rotate(-1.5deg);background:#fff6f3;color:var(--ink);border-radius:5px;padding:18px 22px;display:grid;place-content:center;text-align:center;box-shadow:8px 10px 0 rgba(40,2,16,.45)}
+#kartu span{font:400 clamp(18px,2.4vw,22px)/1.4 Delius,cursive;text-wrap:balance}
+@media(max-width:820px){#buket .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){#kartu{width:94%}.vas{margin-bottom:20px}}
+</style>
+<section id="buket" class="band"><div class="in">
+ <div><h2>Dua puluh enam bunga, dua puluh enam alasan</h2><p>Ketuk satu per satu. Di dalam setiap bunga ada satu alasan kenapa aku sayang kamu.</p>
+ <button class="btn kuning" id="lanjut">Buka bunga berikutnya</button><p id="jumlah" aria-live="polite">26 bunga menunggu dibuka</p></div>
+ <div class="vas"><svg viewBox="0 0 600 830" id="bunga26" role="group" aria-label="Buket berisi 26 bunga"></svg><div id="kartu" aria-live="polite"><span>Mulai dari bunga mana saja. Semuanya milikmu.</span></div></div>
+</div></section>
+
+<style>
+#album{background:var(--pale)}
+#album h2+p{margin:16px 0 clamp(28px,4vw,48px)}
+.baris{display:flex;gap:clamp(10px,1.4vw,18px);margin-bottom:clamp(10px,1.4vw,18px)}
+.baris figure{margin:0;flex:var(--r) 1 0}
+.foto{display:block;width:100%;padding:0;overflow:hidden;border-radius:4px;background:#e9b9be}
+.foto img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.foto:hover img{transform:scale(1.03)}
+.baris .foto{aspect-ratio:var(--r)}
+figcaption{padding:10px 2px 8px;font-size:17px;line-height:1.35;font-family:Delius,cursive}
+@media(max-width:700px){.baris{flex-wrap:wrap}.baris figure:first-child{flex:1 0 100%}.baris figure:not(:first-child){flex-basis:30%}figcaption{font-size:16px}}
+#kamu{background:var(--rasp);color:#fff;padding-inline:0;overflow:hidden}
+#kamu .kepala{padding:0 max(5vw,18px);display:flex;flex-wrap:wrap;gap:16px 40px;align-items:end;justify-content:space-between}
+#kamu .kepala p{margin-top:14px;color:#ffe3e6}
+#kamu .kepala>div:first-child{flex:1 1 300px}.panah{display:flex;gap:10px}.panah button{width:52px;height:52px;border-radius:50%;background:#fff;color:var(--rasp);display:grid;place-items:center}.panah button:hover{background:var(--butter)}
+.geser{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px max(5vw,18px) 18px;scroll-padding-inline:max(5vw,18px);scrollbar-width:thin;scrollbar-color:#ffb9c4 transparent}
+.geser .foto{flex:none;width:auto;height:clamp(400px,64vh,620px);aspect-ratio:var(--r);scroll-snap-align:start;max-width:84vw}
+.tali{position:relative;margin-top:clamp(40px,6vw,80px)}
+.tali>svg{position:absolute;left:0;top:0;width:100%;height:44px}
+.strip{display:flex;gap:clamp(18px,4vw,56px);justify-content:safe center;overflow-x:auto;padding:14px max(5vw,24px) 30px;align-items:flex-start;scrollbar-width:thin;scrollbar-color:#ffb9c4 transparent}
+.strip>div{flex:none;position:relative;width:clamp(150px,17vw,200px);background:#fff;padding:26px 10px 34px;display:grid;gap:8px;transform:rotate(var(--m));transform-origin:50% 0;box-shadow:7px 9px 0 rgba(61,7,27,.35)}
+.strip>div::before{content:"";position:absolute;left:50%;top:-6px;width:14px;height:32px;margin-left:-7px;border-radius:3px;background:linear-gradient(90deg,#ffe3a4,#e0a23a)}
+.strip .foto{aspect-ratio:.88;border-radius:0;min-height:0}
+</style>
+<section id="album" class="band"><div class="in">
+ <h2>Hari besar, hari biasa, semuanya sama kamu</h2><p>Ketuk foto untuk melihatnya lebih besar.</p><div id="dinding"></div>
+</div></section>
+<section id="kamu" class="band">
+ <div class="kepala"><div><h2>Lalu ada kamu, sendirian memenuhi layar</h2><p>Galeri favoritku. Tidak perlu tiket, tidak pernah tutup.</p></div>
+ <div class="panah"><button id="kiri" aria-label="Foto sebelumnya"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l-7 7 7 7"/></svg></button><button id="kanan" aria-label="Foto berikutnya"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 7-7 7"/></svg></button></div></div>
+ <div class="geser" id="geser" tabindex="0" aria-label="Foto kamu"></div>
+ <div class="tali"><svg viewBox="0 0 1000 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4Q500 34 1000 4" fill="none" stroke="#ffd98a" stroke-width="3" vector-effect="non-scaling-stroke"/></svg><div class="strip" id="strip"></div></div>
+</section>
+
+<style>
+#surat{background:var(--blush)}
+#surat .in{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);align-items:center}
+#surat .foto{aspect-ratio:.68;border-radius:999px 999px 0 0;box-shadow:0 0 0 10px #fff6f3,0 0 0 14px var(--gold)}
+.kertas{position:relative;background:#fff9f6;padding:clamp(30px,5vw,68px) clamp(22px,5vw,72px);margin-left:-6%;z-index:1;border-radius:4px;box-shadow:12px 14px 0 rgba(86,13,41,.18);font:18px/1.75 Delius,cursive}
+.kertas h2{margin-bottom:22px}.kertas p{margin-bottom:1.05em;max-width:none}
+.kertas .ttd{font:400 24px/1.3 "Yeseva One",serif;margin:26px 0 0;padding-right:90px;color:var(--rasp)}
+.kertas svg{position:absolute;right:-14px;bottom:-22px;width:clamp(110px,15vw,170px)}
+@media(max-width:760px){#surat .in{grid-template-columns:minmax(0,1fr)}#surat .foto{max-width:270px;margin:auto}.kertas{margin:-46px 0 0;font-size:17px}}
+</style>
+<section id="surat" class="band"><div class="in">
+ <button class="foto" data-f="senyum"><img src="foto/senyum.jpg" width="720" height="1280" loading="lazy" alt="Kamu tersenyum dengan kerudung ungu muda"></button>
+ <article class="kertas"><h2>Inayatul sayang,</h2>
+ <p>Selamat ulang tahun yang ke-26.</p>
+ <p>Aku lama mencari kado yang pas, sampai sadar bahwa yang paling ingin kuberikan adalah ini: bukti bahwa aku memperhatikan. Aku menyimpan foto kita dari hari yang besar, seperti waktu kamu wisuda, sampai hari yang kelihatannya biasa, seperti sekotak donat yang kita buka berdua. Waktu kulihat lagi semuanya, ternyata tidak ada yang biasa.</p>
+ <p>Terima kasih sudah tertawa di sampingku. Terima kasih sudah menggandeng lenganku di begitu banyak foto, dan tetap memilihku di hari-hari yang tidak ada fotonya.</p>
+ <p>Di umur yang baru ini, semoga kamu sehat, tenang, dan dikelilingi orang-orang yang menyayangimu setulus kamu menyayangi mereka. Semoga yang kamu doakan diam-diam dijawab satu per satu. Kalau ada hari yang berat, jangan dijalani sendirian. Ada aku.</p>
+ <p>Aku sayang kamu. Hari ini, tahun depan, dan di semua umur yang belum kita temui.</p>
+ <p class="ttd">Ilham Ali Marka M</p><p style="margin:0;padding-right:90px">yang ingin selalu duduk di sebelahmu</p>
+ <svg viewBox="0 0 200 180" id="pojok" aria-hidden="true"></svg></article>
+</div></section>
+
+<style>
+#lagumu{background:var(--wine);color:#fff;overflow:hidden}
+#lagumu .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,90px);align-items:center}
+#lagumu p{margin:18px 0 26px;color:#ffdfe2}
+#lagumu .btn{display:inline-flex;align-items:center;gap:12px;min-height:54px;background:var(--butter);color:var(--ink);text-decoration:none;font-weight:600}#lagumu .btn:hover{background:#fff}
+#lagumu .piring{display:block;width:min(100%,460px);margin:auto}
+.putar{transform-origin:200px 200px;animation:putar 9s linear infinite}@keyframes putar{to{transform:rotate(1turn)}}
+@media(max-width:760px){#lagumu .in{grid-template-columns:minmax(0,1fr)}#lagumu .piring{max-width:320px}}
+</style>
+<section id="lagumu" class="band"><div class="in">
+ <svg class="piring" viewBox="0 0 440 400" aria-hidden="true"><defs><clipPath id="bulat"><circle cx="200" cy="200" r="74"/></clipPath></defs>
+  <circle cx="210" cy="212" r="184" fill="#2b0413"/><g class="putar"><circle cx="200" cy="200" r="184" fill="#1d0a12"/><g fill="none" stroke="#5b3040" stroke-width="1.5"><circle cx="200" cy="200" r="168"/><circle cx="200" cy="200" r="154"/><circle cx="200" cy="200" r="138"/><circle cx="200" cy="200" r="122"/><circle cx="200" cy="200" r="106"/><circle cx="200" cy="200" r="92"/></g>
+  <path d="M200 200L112 48A176 176 0 0 1 170 26ZM200 200L288 352A176 176 0 0 1 230 374Z" fill="#fff" opacity=".13"/>
+  <image href="foto/wisuda.jpg" x="88" y="104" width="232" height="232" clip-path="url(#bulat)"/><circle cx="200" cy="200" r="76" fill="none" stroke="#e9b04a" stroke-width="5"/><circle cx="200" cy="200" r="6" fill="#fff6f3"/></g>
+  <circle cx="402" cy="46" r="26" fill="#e9b04a"/><circle cx="402" cy="46" r="13" fill="#b8741d"/><path d="M402 46L388 214L322 282" fill="none" stroke="#ffe3a4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M334 268l-32 30 14 14 32-30z" fill="#fff6f3"/></svg>
+ <div><h2>Satu lagu yang selalu mengingatkanku padamu</h2><p>Beautiful in White, dari Shane Filan. Pakai earphone, lalu bayangkan aku duduk di sebelahmu.</p>
+ <a class="btn" id="putarLagu" href="https://www.youtube.com/watch?v=06-XXOTP3Gc" target="_blank" rel="noopener"><svg width="18" height="20" viewBox="0 0 18 20" aria-hidden="true"><path d="M2 1.5l14 8.5-14 8.5z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Putar lagunya di YouTube</a></div>
+</div></section>
+
+<style>
+#kue{background:var(--butter);text-align:center;overflow:hidden}
+#kue p{margin:16px auto 0}
+#kue .meja{display:block;width:min(100%,640px);margin:10px auto 26px;padding:0;min-height:0}
+#kue .meja svg{display:block;width:100%}
+.api{transform-box:fill-box;transform-origin:50% 100%;animation:api .7s ease-in-out infinite alternate}.api.d{animation-delay:-.35s}
+@keyframes api{to{transform:scale(.9,1.1) rotate(2deg)}}
+.asap{opacity:0}.padam .api,.padam .sinar{opacity:0;transition:opacity .25s;animation:none}
+.padam .asap{animation:asap 2.4s ease-out both}@keyframes asap{0%{opacity:.8;transform:none}100%{opacity:0;transform:translateY(-46px)}}
+#akhir{background:#c9cac7;position:relative;overflow:hidden}
+#akhir img{width:min(100%,880px);margin:auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}
+@media(max-width:880px){#akhir img{-webkit-mask-image:none;mask-image:none}}
+#akhir div{position:absolute;left:0;right:0;top:0;padding:clamp(44px,8vw,110px) 22px 0;text-align:center;color:var(--wine)}
+#akhir p{margin:16px auto 0;font-size:clamp(17px,2vw,21px);max-width:34ch}
+footer{background:var(--deep);color:#ffdfe2;padding:34px max(5vw,18px);text-align:center;font-size:14px;line-height:1.6}
+footer p{margin:0 auto 4px;max-width:80ch}footer .btn{background:none;border:2px solid var(--butter);color:var(--butter);margin-bottom:20px}
+#layar{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:rgba(45,4,19,.96);color:#fff}
+dialog[open]{display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr);gap:12px;padding:16px}
+dialog img{width:100%;height:100%;object-fit:contain}
+dialog .panah{justify-content:center}
+</style>
+<section id="kue" class="band"><h2 id="kueJudul">Sekarang, buat satu permintaan</h2><p id="kueTeks">Pejamkan mata sebentar. Kalau sudah, tiup lilinnya.</p>
+ <button class="meja" id="meja" aria-label="Tiup lilin di kue"><svg viewBox="0 0 640 560" id="kueSvg" aria-hidden="true"></svg></button>
+ <button class="btn" id="tiup">Tiup lilinnya</button></section>
+<style>
+#doa{background:var(--blush);text-align:center;overflow:hidden}
+#doa h2{margin-bottom:clamp(34px,5vw,60px)}
+.undangan{position:relative;max-width:860px;margin:auto;background:#fff9f6;border-radius:260px 260px 8px 8px;padding:clamp(76px,10vw,112px) clamp(20px,7vw,92px) clamp(76px,9vw,100px);box-shadow:14px 16px 0 rgba(86,13,41,.18)}
+.undangan::before{content:"";position:absolute;inset:12px;border:3px solid var(--gold);border-radius:248px 248px 4px 4px;pointer-events:none}
+.pasangan{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(8px,2.4vw,26px);align-items:center;max-width:580px;margin:auto}
+.pasangan figure{margin:0}.pasangan .foto{aspect-ratio:.722;border:7px solid #fff;border-radius:3px;box-shadow:5px 7px 0 rgba(86,13,41,.22)}
+.pasangan figure:first-child .foto{transform:rotate(-2deg)}.pasangan figure:last-child .foto{transform:rotate(2deg)}
+.pasangan figcaption{font:400 clamp(20px,3.2vw,28px)/1.15 "Yeseva One",Georgia,serif;padding-top:18px;color:var(--wine);text-wrap:balance}
+.pasangan b{font:400 clamp(38px,7vw,72px)/1 "Yeseva One",Georgia,serif;color:var(--gold);padding-bottom:50px}
+.undangan .lembut{margin:34px auto 26px;font:18px/1.7 Delius,cursive;max-width:46ch}
+.undangan .doaku{font:400 clamp(27px,4.2vw,42px)/1.18 "Yeseva One",Georgia,serif;color:var(--rasp);margin:0 auto;max-width:20ch;text-wrap:balance}
+.undangan dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:36px auto 34px;padding:22px 0;border-block:2px solid #f3c9a0}
+.undangan dt{font-size:15px;color:#7a3a50}.undangan dd{margin:4px 0 0;font-weight:600;line-height:1.35;text-wrap:balance}
+#aamiinTeks{margin:16px auto 0;font:18px/1.5 Delius,cursive;min-height:1.5em}
+.undangan>svg{position:absolute;bottom:-26px;width:clamp(120px,22vw,210px);overflow:visible;pointer-events:none}.undangan .ki{left:-22px;transform:scaleX(-1)}.undangan .ka{right:-22px}
+@media(max-width:560px){.undangan{border-radius:84px 84px 8px 8px;padding:58px 26px 104px}.undangan::before{border-radius:74px 74px 4px 4px;inset:9px}.undangan dl{grid-template-columns:minmax(0,1fr);gap:14px}.pasangan .foto{border-width:5px}.pasangan figcaption{font-size:18px}}
+</style>
+<section id="doa" class="band"><h2>Undangan yang tanggalnya masih kita doakan</h2>
+ <div class="undangan"><div class="pasangan">
+  <figure><button class="foto" data-f="formal-inayatul"><img src="foto/formal-inayatul.jpg" width="424" height="589" loading="lazy" alt="Foto formal Inayatul dengan latar biru"></button><figcaption>Inayatul Munawwara</figcaption></figure><b aria-label="dan">&amp;</b>
+  <figure><button class="foto" data-f="formal-ilham"><img src="foto/formal-ilham.jpg" width="425" height="586" loading="lazy" alt="Foto formal Ilham dengan latar biru"></button><figcaption>Ilham Ali Marka M</figcaption></figure></div>
+  <p class="lembut">Dua foto berlatar biru ini sengaja kusandingkan. Semoga suatu hari keduanya benar-benar bersebelahan, di dalam satu buku nikah yang sama.</p>
+  <p class="doaku">Semoga kita dimudahkan ke jenjang yang serius, tahun depan</p>
+  <dl><div><dt>Tahun</dt><dd>2027, insyaallah</dd></div><div><dt>Hari dan tanggal</dt><dd>Kita pilih berdua</dd></div><div><dt>Restu</dt><dd>Keluargamu dan keluargaku</dd></div></dl>
+  <button class="btn" id="aamiin">Aamiin</button><p id="aamiinTeks" aria-live="polite"></p>
+  <svg class="ki" viewBox="0 0 200 180" aria-hidden="true"></svg><svg class="ka" viewBox="0 0 200 180" aria-hidden="true"></svg></div>
+</section>
+<section id="akhir"><img src="foto/studio.jpg" width="853" height="1280" loading="lazy" alt="Kita berdua duduk di lantai studio, saling menatap dan tertawa"><div><h2>Duduk di sebelahku terus, ya</h2><p>Sampai lilin di kuenya tidak muat lagi.</p></div></section>
+</main>
+<footer><button class="btn" id="ulang">Bungkus lagi kadonya</button><p>27 Desember 2026. Dari Ilham, untuk Inayatul.</p><p>Suara piano: Salamander Grand Piano oleh Alexander Holm. Suara biola dan selo: tonejs-instruments. Keduanya CC BY 3.0, dimainkan ulang dalam gubahan baru.</p></footer>
+<dialog id="besar" aria-label="Foto ukuran besar"><img id="besarImg" alt=""><div class="panah"><button id="dKiri" aria-label="Sebelumnya"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 4l-7 7 7 7"/></svg></button><button id="dTutup" aria-label="Tutup"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 5l12 12M17 5L5 17"/></svg></button><button id="dKanan" aria-label="Berikutnya"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M8 4l7 7-7 7"/></svg></button></div></dialog>
+<canvas id="layar" aria-hidden="true"></canvas>
+<audio id="lagu" src="musik.mp3" loop preload="auto"></audio><audio id="ultah" src="ulangtahun.mp3" preload="auto"></audio>
+
+<script>{
+const $=i=>document.getElementById(i),diam=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* ISI: ubah teks alasan dan keterangan foto di sini */
+const alasan=['Senyummu. Selalu itu dulu.','Pose tangan di dagu itu. Andalanmu, favoritku.','Caramu menggandeng lenganku, seolah di situ memang tempatnya.','Semua warna kerudung cocok di kamu. Aku punya banyak bukti.','Kamu menyelesaikan apa yang kamu mulai, sampai wisuda.','Bersamamu, antre panjang pun terasa sebentar.','Matamu ikut tersenyum sebelum bibirmu.','Kamu bisa menjulurkan lidah ke kamera dan tetap cantik.','Suaramu adalah bunyi favoritku di akhir hari.','Kamu membuat hari Senin terasa seperti Sabtu.','Kamu ingat hal kecil yang orang lain lewatkan.','Kamu mau berbagi donat terakhir. Itu cinta.','Kamu mendoakan orang lain sebelum dirimu sendiri.','Kamu kuat, tapi tetap lembut.','Di dekatmu, aku merasa sudah pulang.','Kamu jujur, juga saat itu tidak mudah.','Enam foto, enam gaya, satu orang yang kusayang.','Kamu percaya padaku di hari aku sendiri ragu.','Tawamu menular. Aku korban tetapnya.','Kamu cantik di pesta, juga di lorong toko sepatu.','Kamu membuatku ingin jadi orang yang lebih baik.','Diam berdua denganmu tidak pernah terasa sepi.','Caramu mendengarkan waktu aku sedang bercerita.','Kamu tidak pernah harus jadi orang lain.','Setiap rencanaku sekarang punya dua kursi.','Karena 26 tahun lalu kamu lahir, dan hidupku jadi seindah ini.'];
+const kita=[[['buket',1.16,'Buketnya mekar. Kamu juga.'],['wisuda',1,'Hari wisudamu. Aku yang paling bangga.'],['biru',.76,'Kamu bergaun biru, aku berbatik.']],
+[['taman',1.5,'Tepi taman, sesudah acara, sebelum lapar.'],['cermin',.75,'Satu cermin, dua orang.'],['toko',.75,'Niatnya belanja, pulangnya bawa foto.']],
+[['jus',1.14,'27 November 2022. Satu gelas, dua senyum.'],['donat',.8,'Selusin donat untuk berdua.'],['intip',.75,'Aku kebagian setengah wajah. Tidak apa-apa.']]];
+const kamu=[['hijau',.667],['kafe',.75],['tatap',.5625],['cincin',.5625],['kenalin',.565]];
+const strip=[[['a1','a2','a3'],-2],[['b1','b2','b3','b4'],1.5],[['c1','c2'],-1.2],[['a4','a5','a6'],2]];
+
+/* bunga */
+const pt=(w,h)=>`M0 0C${-w} ${-h*.25} ${-w} ${-h} 0 ${-h}C${w} ${-h} ${w} ${-h*.25} 0 0Z`;
+const cincin=(n,w,h,f,o=0)=>Array.from({length:n},(_,i)=>`<path d="${pt(w,h)}" transform="rotate(${o+i*360/n})" fill="var(--${f[i%f.length]})" stroke="var(--d)" stroke-width=".7" stroke-opacity=".55"/>`).join('');
+const sari=(n,r,c)=>Array.from({length:n},(_,i)=>{const a=i*2.4,q=r*Math.sqrt((i+.5)/n);return`<circle cx="${(q*Math.cos(a)).toFixed(1)}" cy="${(q*Math.sin(a)).toFixed(1)}" r="1.7" fill="${c}"/>`}).join('');
+const sim={
+ mawar:cincin(6,27,48,['m','d'])+cincin(5,25,38,['m','l'],20)+cincin(5,19,28,['m','l'],50)+cincin(4,13,19,['l','m'],10)+'<path d="M-7 1c0-9 13-9 13 0 0 7-9 7-9 1 0-4 5-4 5 0" fill="none" stroke="var(--d)" stroke-width="2.2" stroke-linecap="round"/>',
+ peoni:cincin(11,14,49,['m','l'])+cincin(9,14,39,['l','m'],15)+cincin(8,12,29,['m','l'],5)+cincin(6,9,19,['l'],20)+sari(9,7,'#ffd166'),
+ aster:cincin(17,6.5,48,['l','m'])+cincin(15,6,38,['l'],9)+'<circle r="12" fill="#e59a24"/><circle r="9" cx="-1.5" cy="-1.5" fill="#ffd166"/>'+sari(14,8,'#c97717'),
+ anemon:cincin(5,27,48,['m'])+cincin(5,22,42,['l','m'],36)+'<circle r="13" fill="var(--l)"/>'+sari(26,14,'#3d071b')+'<circle r="6" fill="#3d071b"/>',
+ krisan:cincin(13,12,48,['d','m'])+cincin(12,11,40,['m'],12)+cincin(10,10,31,['m','l'],4)+cincin(8,8,22,['l'],18)+cincin(6,6,13,['l','m'],0)};
+const daunS='<path d="M0 0C-22-20-20-62 0-92 20-62 22-20 0 0Z" fill="var(--g,#4f7a4a)"/><path d="M0 0C20-20 20-62 0-92Z" fill="#000" opacity=".16"/><path d="M0-4V-80" stroke="#cfe0b4" stroke-width="1.6" opacity=".6"/>';
+$('defs').insertAdjacentHTML('beforeend',Object.entries(sim).map(([k,v])=>`<g id="s-${k}">${v}</g>`).join('')+`<g id="s-daun">${daunS}</g>`);
+const warna=[['#8d0f38','#bd2450','#e2607f'],['#d95878','#f58ea5','#ffc3cd'],['#df6f3f','#ff9e6d','#ffc9a6'],['#dd9a26','#ffcc5c','#ffe8a8'],['#6079cf','#93a8ee','#ccd6fb'],['#e8b9b0','#ffece6','#ffffff']];
+const jenis=Object.keys(sim),v=c=>`--d:${warna[c][0]};--m:${warna[c][1]};--l:${warna[c][2]}`;
+const bunga=(x,y,s,j,c,r=0)=>`<use href="#s-${jenis[j]}" transform="translate(${x} ${y}) scale(${s}) rotate(${r})" style="${v(c)}"/>`;
+const daun=(x,y,s,r,g='#4f7a4a')=>`<use href="#s-daun" transform="translate(${x} ${y}) rotate(${r}) scale(${s})" style="--g:${g}"/>`;
+$('kaki').innerHTML=[[60,120,.9,-60],[130,130,.9,-25],[250,150,.7,-10],[360,150,.7,14],[470,130,.9,28],[545,118,.9,62],[20,150,.8,-85],[585,150,.8,85]].map(a=>daun(...a)).join('')+[[205,128,.62,2,5],[395,130,.62,2,3],[300,140,.66,4,2],[60,120,.8,3,4],[545,122,.8,1,3],[135,112,1.05,0,0],[468,112,1.05,1,1],[250,156,.55,0,1],[350,158,.55,3,0],[15,156,.6,2,1],[590,156,.6,0,2]].map(([x,y,s,j,c],i)=>bunga(x,y,s,j,c,i*37)).join('');
+$('pojok').innerHTML=daun(60,120,.8,-50)+daun(130,70,.8,20)+daun(150,140,.7,80)+bunga(105,105,1.05,1,1)+bunga(160,70,.6,2,5)+bunga(60,145,.6,0,0)+bunga(165,140,.5,3,3);
+
+document.querySelectorAll('.undangan>svg').forEach(e=>e.innerHTML=daun(60,120,.9,-50)+daun(125,60,.9,14)+daun(165,95,.7,60)+daun(95,95,.7,-20)+bunga(140,110,1.05,1,0)+bunga(80,138,.8,3,4)+bunga(170,55,.6,0,1)+bunga(35,155,.5,2,5)+bunga(178,155,.6,4,3)+bunga(122,160,.5,2,5));
+
+/* buket 26 */
+const n=26,pos=Array.from({length:n},(_,i)=>{const q=Math.sqrt((i+.55)/n),a=i*2.39996+.5;return{x:300+q*232*Math.cos(a),y:252+q*206*Math.sin(a)+(q*26),q}}).reverse();
+const cw=[0,1,5,2,0,4,3,1,0,5,2,1,4,0,3,1,5,0,2,1,4,3,0,1,5,0],cj=[0,1,2,3,4,2,0,1,3,1,0,4,2,1,0,3,2,4,1,0,3,2,1,4,0,1];
+let s='';
+for(let i=0;i<17;i++){const a=-168+i*21;s+=daun(300+Math.sin(a/57.3)*165,275-Math.cos(a/57.3)*150,1.5,a,i%2?'#3f6d4c':'#6f9660')}
+s+=[-34,-20,-7,7,20,34].map((x,i)=>`<path d="M${300+x*.6} 620L${300+x*2} 822" stroke="${i%2?'#4f7a4a':'#6f9660'}" stroke-width="9" stroke-linecap="round"/>`).join('');
+s+='<path d="M52 330C120 500 220 610 268 690L332 690C380 610 480 500 548 330 470 400 380 430 300 430 220 430 130 400 52 330Z" fill="#f7a9b5"/><path d="M52 330C120 500 220 610 268 690L300 690 236 424C160 410 100 372 52 330Z" fill="#ffc6cd"/><path d="M548 330C480 500 380 610 332 690L316 690 384 418C450 402 504 370 548 330Z" fill="#e58a9b"/>';
+pos.forEach((p,i)=>{const z=p.q>.8?1.02:1.1;s+=`<g class="b" data-i="${i}" role="button" tabindex="0" aria-label="Bunga ${i+1}" transform="translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})"><g><circle class="halo" r="${54*z}" fill="#ffd98a"/><use href="#s-${jenis[cj[i]]}" transform="scale(${z}) rotate(${i*47})" style="${v(cw[i])}"/><path class="hati" d="M0 11C-18-2-10-14 0-6 10-14 18-2 0 11Z" fill="#fff" stroke="#560d29" stroke-width="2"/></g></g>`});
+const B=$('bunga26');B.innerHTML=s;
+const buka=new Set();
+const pilih=g=>{const i=+g.dataset.i;B.querySelector('.ini')?.classList.remove('ini');g.classList.add('ini','sudah');buka.add(i);
+ $('kartu').firstElementChild.textContent=alasan[i];
+ $('jumlah').textContent=buka.size<n?`${buka.size} dari 26 bunga sudah terbuka`:'Semua bunga terbuka, dan alasannya masih banyak';
+ if(buka.size===n)$('lanjut').textContent='Baca lagi dari awal';
+ if(buka.size===n&&!B.selesai){B.selesai=1;hujan(90)}};
+let urut=0;
+B.addEventListener('click',e=>{const g=e.target.closest('.b');if(g)pilih(g)});
+B.addEventListener('keydown',e=>{const g=e.target.closest('.b');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pilih(g)}});
+$('lanjut').onclick=()=>{if(buka.size<n)while(buka.has(urut%n))urut++;pilih(B.querySelector(`[data-i="${urut++%n}"]`))};
+
+/* foto */
+const alt={buket:'Kita berdua dengan buket bunga di acara kelulusan',wisuda:'Kita di hari wisuda, kamu memakai kebaya merah muda',biru:'Kita berdiri berdampingan, kamu bergaun biru',taman:'Kita duduk di tepi taman',cermin:'Foto kita di depan cermin toko',toko:'Kita berpose di toko baju',jus:'Dua foto kita dengan segelas minuman',donat:'Kita dengan sekotak donat',intip:'Kamu di depan, separuh wajahku di samping',hijau:'Potretmu dengan kemeja kotak-kotak',kafe:'Kamu tersenyum di meja kafe',tatap:'Kamu bertopang dagu',cincin:'Kamu dengan kerudung ungu muda',kenalin:'Potretmu, latar hitam putih','formal-inayatul':'Foto formal Inayatul','formal-ilham':'Foto formal Ilham'};
+const foto=(f,r)=>`<button class="foto" data-f="${f}" ${r?`style="--r:${r}"`:''}><img src="foto/${f}.jpg" loading="lazy" alt="${alt[f]||'Foto gaya photobox'}"></button>`;
+$('dinding').innerHTML=kita.map(b=>`<div class="baris">${b.map(([f,r,t])=>`<figure style="--r:${r}">${foto(f,r)}<figcaption>${t}</figcaption></figure>`).join('')}</div>`).join('');
+$('geser').innerHTML=kamu.map(a=>foto(...a)).join('');
+$('strip').innerHTML=strip.map(([f,m])=>`<div style="--m:${m}deg">${f.map(x=>foto(x)).join('')}</div>`).join('');
+const G=$('geser'),maju=d=>G.scrollBy({left:d*(G.firstElementChild.offsetWidth+16),behavior:diam?'auto':'smooth'});
+$('kiri').onclick=()=>maju(-1);$('kanan').onclick=()=>maju(1);
+G.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();maju(e.key==='ArrowRight'?1:-1)}});
+const semua=[...document.querySelectorAll('.foto')].map(b=>b.dataset.f),D=$('besar');let kini=0;
+const lihat=i=>{kini=(i+semua.length)%semua.length;const m=$('besarImg');m.src=`foto/${semua[kini]}.jpg`;m.alt=alt[semua[kini]]||'Foto'};
+document.addEventListener('click',e=>{const b=e.target.closest('.foto');if(b){lihat(semua.indexOf(b.dataset.f));D.showModal()}});
+$('dKiri').onclick=()=>lihat(kini-1);$('dKanan').onclick=()=>lihat(kini+1);$('dTutup').onclick=()=>D.close();$('besarImg').onclick=()=>D.close();
+D.addEventListener('keydown',e=>{if(e.key==='ArrowRight')lihat(kini+1);if(e.key==='ArrowLeft')lihat(kini-1)});
+
+/* kue */
+const tetes=(x,w,y,n,c)=>{let p=`M${x} ${y}`;const q=w/n;for(let i=0;i<n;i++){const h=[26,44,20,36,52,24][i%6];p+=`v${h}a${q/2} ${q/2} 0 0 0 ${q} 0v${-h}`}return`<path d="${p}Z" fill="${c}"/>`};
+const tingkat=(x,y,w,h,a,b,c,n)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="16" fill="${a}"/><path d="M${x+w*.72} ${y}h${w*.28-16}q16 0 16 16v${h-32}q0 16-16 16h${-(w*.28-16)}z" fill="${b}"/>`+tetes(x,w,y+14,n,c)+`<rect x="${x-5}" y="${y-8}" width="${w+10}" height="26" rx="13" fill="${c}"/>`;
+const lilin=(x,t,k)=>`<text x="${x}" y="176" font-family="Yeseva One,Georgia,serif" font-size="112" text-anchor="middle" fill="#b02a55" stroke="#fff6f3" stroke-width="7" paint-order="stroke">${t}</text><path d="M${x} 94v-14" stroke="#3d071b" stroke-width="4" stroke-linecap="round"/><g class="api ${k}"><path d="M${x} 82c-20-10-16-32 0-58 16 26 20 48 0 58z" fill="#f2711c"/><path d="M${x} 81c-11-6-9-20 0-36 9 16 11 30 0 36z" fill="#fff1b8"/></g><path class="asap" d="M${x} 76c-12-14 12-22 0-38s10-20 2-34" fill="none" stroke="#8d6a5a" stroke-width="4" stroke-linecap="round"/>`;
+$('kueSvg').innerHTML='<ellipse class="sinar" cx="320" cy="90" rx="190" ry="88" fill="#ffecbb"/><ellipse cx="320" cy="528" rx="250" ry="20" fill="#e0a94a"/><path d="M276 470h88l22 54H254z" fill="#fff6f3"/><path d="M330 470h34l22 54h-50z" fill="#ecc9c4"/><rect x="66" y="450" width="508" height="26" rx="13" fill="#fff6f3"/><path d="M400 450h161a13 13 0 0 1 0 26H400z" fill="#ecc9c4"/>'
++tingkat(112,322,416,130,'#b02a55','#8f1b43','#ffcfd4',9)+tingkat(186,178,268,146,'#ffe6e6','#f8c3c9','#b02a55',7)
++lilin(272,'2','')+lilin(368,'6','d')
++daun(150,330,.6,-70)+daun(230,316,.6,50)+daun(470,330,.6,64)+daun(420,190,.5,70)
++bunga(190,322,.82,0,0)+bunga(140,340,.55,1,1)+bunga(238,330,.52,2,5)+bunga(462,330,.7,1,2)+bunga(506,346,.48,0,1)+bunga(430,186,.62,3,1)+bunga(466,204,.4,2,5)+bunga(206,196,.42,4,3)+bunga(322,440,.44,1,1)+bunga(362,446,.32,2,5)+bunga(284,446,.32,0,2);
+const lagu=$('lagu'),ultah=$('ultah'),K=$('kue');let mau=false;
+const tombol=()=>$('musikBtn').setAttribute('aria-pressed',mau);
+const main=a=>{const p=a.play();if(p)p.catch(()=>{mau=false;tombol()})};
+const tiup=()=>{
+ if(K.classList.contains('padam')){K.classList.remove('padam');$('kueJudul').textContent='Sekarang, buat satu permintaan';$('kueTeks').textContent='Pejamkan mata sebentar. Kalau sudah, tiup lilinnya.';$('tiup').textContent='Tiup lilinnya';return}
+ K.classList.add('padam');$('kueJudul').textContent='Semoga dikabulkan, Sayang';$('kueTeks').textContent='Rahasiakan dulu permintaanmu. Kalau boleh, aku mau ikut mewujudkannya.';$('tiup').textContent='Nyalakan lagi';
+ hujan(170);lagu.pause();ultah.currentTime=0;mau=true;tombol();main(ultah)};
+$('tiup').onclick=tiup;$('meja').onclick=tiup;
+$('putarLagu').addEventListener('click',()=>{mau=false;tombol();lagu.pause();ultah.pause()});
+ultah.onended=()=>{if(mau)main(lagu)};
+$('musikBtn').onclick=()=>{mau=!mau;tombol();if(mau)main(lagu);else{lagu.pause();ultah.pause()}};
+document.addEventListener('visibilitychange',()=>{if(document.hidden){lagu.pause();ultah.pause()}else if(mau)main(lagu)});
+
+$('aamiin').onclick=()=>{$('aamiinTeks').textContent='Aamiin. Aku yang ikhtiar, kita yang berdoa.';hujan(120)};
+
+/* kelopak jatuh */
+const L=$('layar'),x=L.getContext('2d');let P=[],jalan=0;
+const hujan=(k,lama=0)=>{if(diam)return;const W=innerWidth,H=innerHeight,r=Math.min(2,devicePixelRatio||1);L.width=W*r;L.height=H*r;x.setTransform(r,0,0,r,0,0);
+ const C=['#bd2450','#f58ea5','#ffc3cd','#ff9e6d','#ffcc5c','#ffffff'];
+ for(let i=0;i<k;i++)P.push({x:Math.random()*W,y:-20-Math.random()*H*(1+lama),v:1.6+Math.random()*2.2,a:Math.random()*6.3,p:.02+Math.random()*.04,s:7+Math.random()*9,c:C[i%6],g:Math.random()*6.3});
+ if(!jalan){jalan=1;let t0=performance.now();const f=t=>{const d=Math.min(3,(t-t0)/16.7);t0=t;x.clearRect(0,0,innerWidth,innerHeight);
+  P=P.filter(p=>p.y<innerHeight+30);for(const p of P){p.y+=p.v*d;p.g+=.025*d;p.x+=Math.sin(p.g)*1.1*d;p.a+=p.p*d;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.scale(1,.45+.5*Math.abs(Math.sin(p.g*1.3)));x.fillStyle=p.c;x.beginPath();x.moveTo(0,p.s);x.bezierCurveTo(-p.s*1.2,0,-p.s*.7,-p.s,0,-p.s*.7);x.bezierCurveTo(p.s*.7,-p.s,p.s*1.2,0,0,p.s);x.fill();x.restore()}
+  if(P.length)requestAnimationFrame(f);else jalan=0};requestAnimationFrame(f)}};
+
+/* kado */
+const kado=$('kado'),isi=[document.querySelector('header'),document.querySelector('main'),document.querySelector('footer')];
+const kunci=k=>{document.body.classList.toggle('kunci',k);isi.forEach(e=>e.inert=k)};kunci(true);
+const hari=new Date(2026,11,27);
+const hitung=()=>{const d=hari-new Date(),t=$('hitung');if(d>0){const m=Math.floor(d/6e4),h=Math.floor(m/1440),j=Math.floor(m/60)%24;t.textContent=`${h?h+' hari ':''}${j} jam ${m%60} menit lagi menuju 27 Desember`}else t.textContent='27 Desember 2026, hari favoritku'};hitung();const jam=setInterval(hitung,2e4);
+$('bukaBtn').onclick=()=>{kado.classList.add('buka');scrollTo(0,0);mau=true;tombol();main(lagu);hujan(110,.6);setTimeout(()=>{kado.style.display='none';kunci(false)},diam?0:2100)};
+$('ulang').onclick=()=>{kado.style.display='';kunci(true);scrollTo({top:0,behavior:'instant'});lagu.pause();ultah.pause();lagu.currentTime=0;mau=false;tombol();void kado.offsetWidth;kado.classList.remove('buka');$('bukaBtn').focus({preventScroll:true})};
+}</script>
+</body></html>
